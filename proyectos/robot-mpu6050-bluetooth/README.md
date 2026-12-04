@@ -1,5 +1,11 @@
-# Robot Mpu6050 Bluetooth
+# Robot ESP32 con MPU6050 por Bluetooth
 
-Esta carpeta conserva los componentes MATLAB y Arduino/ESP32 relacionados. Los prefijos `matlab--` y `arduino--` identifican cada archivo. Revisa la conexión y dependencias indicadas dentro del código.
+Este proyecto reúne el firmware del ESP32 y las interfaces de MATLAB para leer el MPU6050, controlar el robot por Bluetooth y enviar trayectorias o comandos de movimiento.
 
-Archivos: `matlab--Comentado_GUI_Robot_MPU6050_Leo.m`, `matlab--GUI_Robot_MPU6050_Leo.m`, `arduino--Comentado_MPU6050_L.ino`.
+## Archivos
+
+- `robot_esp32_mpu6050_bluetooth.ino`: firmware del ESP32; maneja el sensor y la comunicación Bluetooth.
+- `control_robot_esp32_mpu6050_bluetooth.m`: interfaz MATLAB para el control y la visualización.
+- `control_robot_esp32_mpu6050_bluetooth_comentado.m`: versión comentada para estudiar el flujo del programa.
+
+Configura el nombre del dispositivo Bluetooth y el canal de conexión según el ESP32.
