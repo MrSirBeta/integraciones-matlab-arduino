@@ -1,5 +1,10 @@
-# Sensor Mma845X
+# Robot ESP32 con sensor MMA845x
 
-Esta carpeta conserva los componentes MATLAB y Arduino/ESP32 relacionados. Los prefijos `matlab--` y `arduino--` identifican cada archivo. Revisa la conexión y dependencias indicadas dentro del código.
+Este proyecto integra un acelerómetro MMA845x con un ESP32 y MATLAB. El firmware lee el sensor por I²C, envía las aceleraciones por Serial y acepta comandos para el control de motores.
 
-Archivos: `matlab--GUI_Robot_MMA845x.m`, `arduino--MMA845X.ino`.
+## Archivos
+
+- `robot_esp32_mma845x_serial.ino`: lectura del MMA845x y comunicación serial con MATLAB.
+- `control_robot_esp32_mma845x_serial.m`: interfaz MATLAB para operar el robot y visualizar la orientación estimada.
+
+Verifica la dirección I²C, el puerto COM y el cableado antes de ejecutar el proyecto.
