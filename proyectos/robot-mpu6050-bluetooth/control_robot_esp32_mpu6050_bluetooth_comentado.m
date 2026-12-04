@@ -1,4 +1,4 @@
-function GUI_Robot_MPU6050_Leo
+function control_robot_esp32_mpu6050_bluetooth_comentado
 % -------------------------------------------------------------
 % Esta es la definición de una FUNCIÓN en MATLAB.
 % El nombre del archivo .m debe coincidir con este nombre.
